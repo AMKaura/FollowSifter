@@ -1,10 +1,10 @@
-
 # FollowSifter
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyScript](https://img.shields.io/badge/PyScript-7C3AED?style=flat-square)
 ![Open Source](https://img.shields.io/badge/Open_Source-22C55E?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-In_Development-F59E0B?style=flat-square)
+![Privacy](https://img.shields.io/badge/Privacy-Client_Side-0EA5E9?style=flat-square)
 
 **Find out who doesn't follow you back on Instagram.**
 
@@ -16,13 +16,24 @@ A free, open-source Instagram following analyzer built with Python and PyScript.
 
 FollowSifter compares your Instagram followers and following lists to identify accounts that don't follow you back.
 
-Simply export your Instagram data, run the application locally, and see the results in your browser.
+Simply export your Instagram data, launch the application locally, and drag and drop your files directly into your browser.
+
+## ✨ Features
+
+- Drag-and-drop file loading
+- No Instagram login or credentials required
+- Client-side data processing
+- Linear-time comparison algorithm
+- Instagram profile links
+- Free and open source
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 
 - Python installed on your computer
+- A modern web browser
+- An internet connection to load the PyScript runtime
 - Instagram followers and following data exported in JSON format
 
 ### Installation
@@ -39,23 +50,34 @@ Download your *Followers and Following* information from Instagram. Select **All
 
 [Instagram's official export instructions](https://help.instagram.com/181231772500920/)
 
-**3. Add your JSON files.**
-
-Place `followers_1.json` and `following.json` in the repository's root directory.
-
-**4. Start the local server.**
+**3. Start the local server.**
 
 Open a terminal in the project directory and run:
 
+Windows:
+
 ```bash
-py -m http.server 8000 or python3 -m http.server 8000
+py -m http.server 8000 --bind 127.0.0.1
 ```
 
-**5. Launch FollowSifter.**
+macOS or Linux:
+
+```bash
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+**4. Launch FollowSifter.**
 
 Open the following address in your browser:
 
 [http://127.0.0.1:8000/](http://127.0.0.1:8000/)
+
+**5. Drag and drop your files.**
+
+- Drop `followers_1.json` into the Followers field.
+- Drop `following.json` into the Following field.
+
+The application automatically processes your data and displays the results once both files have been loaded.
 
 ### 🎬 Video Walkthrough
 
@@ -67,16 +89,28 @@ Open the following address in your browser:
 
 ## ⚙️ How It Works
 
-1. **Read** — Loads your exported Instagram JSON files.
-2. **Compare** — Uses Python dictionary lookups to identify non-mutual follows.
-3. **Display** — Shows matching usernames and their Instagram profile links.
+1. **Listen** — Event listeners detect files dropped into either input field.
+2. **Read** — Asynchronously reads and parses the exported Instagram JSON files.
+3. **Compare** — Uses Python dictionary lookups to identify non-mutual follows.
+4. **Display** — Shows matching usernames and their Instagram profile links.
 
 The comparison algorithm runs in linear time, **O(n + m)**, where *n* and *m* represent the sizes of your following and followers lists.
+
+## 🔒 Privacy
+
+Your Instagram data is processed directly within your browser using PyScript.
+
+- No Instagram credentials required.
+- No personal data uploaded to a backend.
+- No database storing your Instagram information.
+- No need to place personal JSON files inside the repository.
 
 ## 📌 Important Notes
 
 - Results may include deactivated or renamed accounts due to outdated information in Instagram's exports.
-- The current local version serves JSON files through your development server. Run it only on a trusted computer.
+- Results reflect your exported data, not your live Instagram following activity.
+- The current implementation supports one followers file and one following file.
+- Never commit your personal Instagram JSON files to a public repository.
 
 ---
 
