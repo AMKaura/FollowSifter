@@ -11,10 +11,26 @@
     </script>
 
     <script type="py" src="./unfollowers.py"></script>
+    <style>
+        #drop-zone {
+            border: 2px dashed gray;
+            border-radius: 10px;
+            padding: 40px;
+            text-align: center;
+        }
+    </style>
 </head>
 
 <body>
-    <h1>FollowSifter</h1>
+    <h1>Drag and Drop Test</h1>
+
+    <div id="drop-zone">
+        Drag and drop a file here
+    </div>
+
+    <p id="status"></p>
+
+    <script type="py" src="./main.py"></script>
 
     <div id="textarea"></div>
     <pyscript src="unfollowers.py"></pyscript>
