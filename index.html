@@ -18,7 +18,16 @@
             text-align: center;
             margin-bottom: 15px;
         }
-
+        .drop-container {
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            min-width: 100vh
+        }
+        .drop-section {
+            text-align: center;
+            flex: 1;
+        }
         #textarea {
             overflow-wrap: anywhere;
         }
@@ -28,18 +37,23 @@
 <body>
 
     <h1>FollowSifter</h1>
+    <div class = "drop-container">
+        <div class = "drop-section">
+            <h3>Followers</h3>
 
-    <h3>Followers</h3>
+            <div id="follower-drop-zone">
+                Drag and drop followers_1.json here
+            </div>
+        </div>
+        <div class = "drop-section">
+            <h3>Following</h3>
 
-    <div id="follower-drop-zone">
-        Drag and drop followers_1.json here
+            <div id="following-drop-zone">
+                Drag and drop following.json here
+            </div>
+        </div>
     </div>
 
-    <h3>Following</h3>
-
-    <div id="following-drop-zone">
-        Drag and drop following.json here
-    </div>
 
     <p id="status"></p>
 
