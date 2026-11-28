@@ -10,33 +10,44 @@
             src="https://pyscript.net/releases/2024.10.2/core.js">
     </script>
 
-    <script type="py" src="./unfollowers.py"></script>
     <style>
         #follower-drop-zone, #following-drop-zone {
             border: 2px dashed gray;
             border-radius: 10px;
             padding: 40px;
             text-align: center;
+            margin-bottom: 15px;
+        }
+
+        #textarea {
+            overflow-wrap: anywhere;
         }
     </style>
 </head>
 
 <body>
-    <h1>Drag and Drop Test</h1>
+
+    <h1>FollowSifter</h1>
+
+    <h3>Followers</h3>
 
     <div id="follower-drop-zone">
-        Drag and drop a file here
+        Drag and drop followers_1.json here
     </div>
 
+    <h3>Following</h3>
+
     <div id="following-drop-zone">
-        Drag and drop a file here
+        Drag and drop following.json here
     </div>
 
     <p id="status"></p>
 
-    <script type="py" src="./main.py"></script>
+    <h2>Results</h2>
 
     <div id="textarea"></div>
-    <pyscript src="unfollowers.py"></pyscript>
+
+    <script type="py" src="./main.py"></script>
+
 </body>
 </html>
