@@ -1,9 +1,10 @@
+
 # FollowSifter
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyScript](https://img.shields.io/badge/PyScript-7C3AED?style=flat-square)
 ![Open Source](https://img.shields.io/badge/Open_Source-22C55E?style=flat-square)
-![Status](https://img.shields.io/badge/Status-In_Development-F59E0B?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Complete-22C55E?style=flat-square)
 ![Privacy](https://img.shields.io/badge/Privacy-Client_Side-0EA5E9?style=flat-square)
 
 **Find out who doesn't follow you back on Instagram.**
@@ -78,12 +79,6 @@ Open the following address in your browser:
 - Drop `following.json` into the Following field.
 
 The application automatically processes your data and displays the results once both files have been loaded.
-
-### 🎬 Video Walkthrough
-
-![Work In Progress](https://img.shields.io/badge/Video_Tutorial-Work_in_Progress-F59E0B?style=flat-square)
-
-*The installation and usage walkthrough is currently in production. Coming soon!*
 
 ---
 
